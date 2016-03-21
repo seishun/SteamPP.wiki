@@ -1,1 +1,1 @@
-Welcome to the SteamPP wiki!
+This was an accident.
